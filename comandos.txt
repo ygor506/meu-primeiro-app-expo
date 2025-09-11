@@ -9,5 +9,9 @@ comandos para verificar pacotes
 *** comandos para rodar o projeto ***
 1- npx expo start
 
+
+*** arrumar web expo (libera a opção w do runtime) ***
+npx expo install react-dom react-native-web @expo/metro-runtime
+
 *** limpar terminal
 1- clear 
