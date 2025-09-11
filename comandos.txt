@@ -1,0 +1,13 @@
+comandos para verificar pacotes 
+1- none --vercion
+2- npm --version
+3- expo -- version
+
+*** comando para iniciar o projeto ***
+1- expo init
+
+*** comandos para rodar o projeto ***
+1- npx expo start
+
+*** limpar terminal
+1- clear 
